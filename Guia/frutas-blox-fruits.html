@@ -1,0 +1,609 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Frutas de Blox Fruits | Roblox Hub</title>
+
+<style>
+*{box-sizing:border-box}
+
+body{
+  margin:0;
+  background:#090c18;
+  color:white;
+  font-family:Arial,sans-serif;
+  line-height:1.6;
+}
+
+header{
+  text-align:center;
+  padding:55px 20px;
+  background:linear-gradient(135deg,#171c3a,#482078);
+}
+
+header h1{font-size:clamp(30px,5vw,46px);margin:0}
+header p{color:#d4c9ef}
+
+nav{
+  background:#11172b;
+  padding:16px;
+  text-align:center;
+}
+
+nav a{color:#c4a8ff;text-decoration:none}
+
+main{max-width:1150px;margin:auto;padding:25px 18px}
+
+section{
+  margin-bottom:30px;
+  background:#171d32;
+  padding:24px;
+  border:1px solid #303855;
+  border-radius:15px;
+}
+
+h2{color:#b49aff}
+p{color:#c5cada}
+
+.hero-image{
+  width:100%;
+  max-height:320px;
+  object-fit:cover;
+  border-radius:12px;
+  margin-top:15px;
+}
+
+.comun{color:#bdbdbd}
+.poco{color:#3498ff}
+.rara{color:#a855f7}
+.legendaria{color:#ff69b4}
+.mitica{color:#ff3030}
+
+.rareza{
+  display:inline-block;
+  font-size:12px;
+  font-weight:bold;
+  padding:4px 10px;
+  border-radius:20px;
+  background:#303852;
+}
+
+.grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(210px,1fr));
+  gap:16px;
+}
+
+.card{
+  background:#222943;
+  border:1px solid #394360;
+  border-radius:12px;
+  overflow:hidden;
+}
+
+.card img{
+  width:100%;
+  height:165px;
+  object-fit:cover;
+  display:block;
+}
+
+.card-content{padding:15px}
+.card-content p{font-size:14px}
+
+.note{
+  background:#25213d;
+  border-left:4px solid #9872ed;
+  padding:14px;
+  border-radius:7px;
+  color:#ddd4f5;
+  margin-top:15px;
+}
+
+.steps{padding-left:22px;color:#c5cada}
+.steps li{margin-bottom:9px}
+
+.search{
+  width:100%;
+  padding:14px;
+  margin:12px 0;
+  border-radius:9px;
+  border:1px solid #7654c7;
+  background:#101528;
+  color:white;
+  font-size:15px;
+}
+
+.filters{
+  display:flex;
+  flex-wrap:wrap;
+  gap:8px;
+  margin:12px 0 20px;
+}
+
+.filters button{
+  padding:9px 14px;
+  border:1px solid #414967;
+  border-radius:20px;
+  background:#222943;
+  color:white;
+  cursor:pointer;
+}
+
+.filters button.active,
+.filters button:hover{
+  background:#7045d8;
+}
+
+.catalogo{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(210px,1fr));
+  gap:16px;
+}
+
+.fruta-card{
+  background:#222943;
+  border:1px solid #394360;
+  border-radius:13px;
+  overflow:hidden;
+}
+
+.fruta-card img{
+  width:100%;
+  height:175px;
+  object-fit:contain;
+  padding:12px;
+  background:#151a2c;
+}
+
+.fruta-info{padding:15px}
+.fruta-info h3{margin:5px 0}
+.fruta-info p{font-size:13px}
+
+.metodo{
+  border-top:1px solid #394360;
+  padding-top:10px;
+}
+
+.empty{
+  text-align:center;
+  padding:25px;
+  color:#aaa;
+  display:none;
+}
+
+table{
+  width:100%;
+  border-collapse:collapse;
+  margin-top:15px;
+}
+
+th,td{
+  text-align:left;
+  padding:12px;
+  border-bottom:1px solid #394360;
+}
+
+th{color:#c4a8ff}
+
+footer{
+  background:#11172b;
+  padding:25px;
+  text-align:center;
+  color:#999fb3;
+  font-size:13px;
+}
+
+@media(max-width:600px){
+  section{padding:17px}
+  table{font-size:12px}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <h1>🍎 Guía completa de frutas</h1>
+  <p>Catálogo, rarezas y métodos para conseguir frutas en Blox Fruits.</p>
+</header>
+
+<nav>
+  <a href="../index.html">← Volver a Roblox Hub</a>
+</nav>
+
+<main>
+
+<section>
+  <h2>🍎 ¿Qué son las frutas?</h2>
+  <p>
+    Las frutas son elementos fundamentales de Blox Fruits.
+    Al consumir una, obtienes poderes especiales que sirven
+    para combatir, explorar y desplazarte por el mundo.
+  </p>
+  <p>
+    Existen diferentes familias: Natural, Elemental y Bestia.
+    También se clasifican en cinco rarezas.
+  </p>
+  <img class="hero-image"
+       src="../imagenes/frutas-blox-fruits.jpg"
+       alt="Frutas de Blox Fruits">
+</section>
+
+<section>
+  <h2>🏆 Rarezas</h2>
+  <div class="grid">
+    <div class="card card-content">
+      <h3 class="comun">Común</h3>
+      <p>Primera categoría de rareza.</p>
+    </div>
+    <div class="card card-content">
+      <h3 class="poco">Poco común</h3>
+      <p>Categoría superior a común.</p>
+    </div>
+    <div class="card card-content">
+      <h3 class="rara">Rara</h3>
+      <p>Frutas de rareza intermedia.</p>
+    </div>
+    <div class="card card-content">
+      <h3 class="legendaria">Legendaria</h3>
+      <p>Frutas de categoría alta.</p>
+    </div>
+    <div class="card card-content">
+      <h3 class="mitica">Mítica</h3>
+      <p>Categoría de rareza muy alta.</p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <h2>🎲 1. Gacha de Zioles</h2>
+  <img class="hero-image"
+       src="../imagenes/zioles.jpg"
+       alt="Zioles">
+
+  <p>
+    Zioles permite obtener una fruta física aleatoria
+    utilizando Beli.
+  </p>
+
+  <h3>¿Cómo funciona?</h3>
+  <ol class="steps">
+    <li>Necesitas tener al menos nivel 50.</li>
+    <li>Busca a Zioles en el Sea correspondiente.</li>
+    <li>Habla con él y revisa el precio mostrado.</li>
+    <li>Realiza la tirada si tienes suficiente Beli.</li>
+    <li>Recibirás una fruta aleatoria.</li>
+  </ol>
+
+  <h3>Ubicaciones</h3>
+  <div class="grid">
+    <div class="card">
+      <img src="../imagenes/zioles-first-sea.jpg" alt="Zioles First Sea">
+      <div class="card-content">
+        <h3>First Sea</h3>
+        <p>Middle Town.</p>
+      </div>
+    </div>
+    <div class="card">
+      <img src="../imagenes/zioles-second-sea.jpg" alt="Zioles Second Sea">
+      <div class="card-content">
+        <h3>Second Sea</h3>
+        <p>Café.</p>
+      </div>
+    </div>
+    <div class="card">
+      <img src="../imagenes/zioles-third-sea.jpg" alt="Zioles Third Sea">
+      <div class="card-content">
+        <h3>Third Sea</h3>
+        <p>Mansion.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="note">
+    El Gacha tiene un tiempo de espera de aproximadamente
+    dos horas. No hay porcentajes oficiales verificables
+    para cada fruta individual.
+  </div>
+</section>
+
+<section>
+  <h2>🏪 2. Blox Fruit Dealer</h2>
+  <img class="hero-image"
+       src="../imagenes/blox-fruit-dealer.jpg"
+       alt="Blox Fruit Dealer">
+
+  <p>
+    El vendedor permite comprar frutas utilizando Beli
+    o Robux. El inventario de frutas disponibles cambia
+    periódicamente.
+  </p>
+
+  <ol class="steps">
+    <li>Busca al Blox Fruit Dealer.</li>
+    <li>Abre su inventario.</li>
+    <li>Revisa las frutas disponibles.</li>
+    <li>Comprueba el precio.</li>
+    <li>Selecciona la fruta que deseas comprar.</li>
+  </ol>
+</section>
+
+<section>
+  <h2>🌳 3. Aparición natural</h2>
+  <img class="hero-image"
+       src="../imagenes/fruta-arbol.jpg"
+       alt="Fruta encontrada en el mapa">
+
+  <p>
+    Las frutas pueden aparecer físicamente en diferentes
+    lugares del mapa, normalmente cerca de árboles.
+  </p>
+
+  <ol class="steps">
+    <li>Explora las diferentes islas.</li>
+    <li>Revisa las zonas cercanas a los árboles.</li>
+    <li>Busca frutas en el suelo.</li>
+    <li>Acércate y recógelas.</li>
+  </ol>
+</section>
+
+<section>
+  <h2>🔄 4. Intercambios</h2>
+  <img class="hero-image"
+       src="../imagenes/trade-frutas.jpg"
+       alt="Intercambio de frutas">
+
+  <p>
+    Puedes intercambiar frutas almacenadas con otros jugadores
+    utilizando el sistema oficial de intercambios.
+  </p>
+
+  <ul class="steps">
+    <li>Comprueba el valor de las frutas.</li>
+    <li>Revisa toda la oferta antes de aceptar.</li>
+    <li>No entregues tu cuenta a nadie.</li>
+    <li>Evita intercambios fuera del sistema del juego.</li>
+  </ul>
+</section>
+
+<section>
+  <h2>🦊 5. Métodos especiales</h2>
+
+  <div class="grid">
+    <div class="card">
+      <img src="../imagenes/frutas/Kitsune_Fruit.webp" alt="Kitsune">
+      <div class="card-content">
+        <h3>Kitsune</h3>
+        <span class="rareza mitica">MÍTICA</span>
+        <p>
+          Puede obtenerse mediante Dealer, Gacha, aparición
+          natural e intercambios.
+        </p>
+        <p>
+          <strong>Kitsune Shrine:</strong> en Kitsune Island,
+          puedes ofrecer entre 15 y 25 Azure Embers.
+          La posibilidad de recibir la fruta física es
+          muy baja, aproximadamente 0.1% según la wiki.
+        </p>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="../imagenes/frutas/Dragon_Fruit.webp" alt="Dragon">
+      <div class="card-content">
+        <h3>Dragon</h3>
+        <span class="rareza mitica">MÍTICA</span>
+        <p>
+          Puede obtenerse mediante Dealer, Gacha, aparición
+          natural e intercambios.
+        </p>
+        <p>
+          <strong>Prehistoric Island:</strong> durante el
+          Volcano Event puedes conseguir Dragon Eggs.
+          Existe una posibilidad especial de obtener Dragon
+          al recoger un huevo.
+        </p>
+      </div>
+    </div>
+  </div>
+
+  <div class="note">
+    Las actividades especiales no garantizan obtener
+    la fruta. Consulta los requisitos del juego.
+  </div>
+</section>
+
+<section>
+  <h2>📚 Catálogo completo de frutas</h2>
+  <p>
+    Busca una fruta por su nombre o filtra por rareza.
+    Cada tarjeta muestra su descripción y formas conocidas
+    de conseguirla.
+  </p>
+
+  <input class="search" id="buscarFruta"
+         placeholder="🔎 Buscar fruta...">
+
+  <div class="filters">
+    <button class="active" data-filter="todos">Todas</button>
+    <button data-filter="comun">Común</button>
+    <button data-filter="poco">Poco común</button>
+    <button data-filter="rara">Rara</button>
+    <button data-filter="legendaria">Legendaria</button>
+    <button data-filter="mitica">Mítica</button>
+  </div>
+
+  <div class="catalogo" id="catalogoFrutas"></div>
+  <div class="empty" id="sinResultados">
+    No encontramos frutas con esa búsqueda.
+  </div>
+</section>
+
+<section>
+  <h2>💡 Consejos</h2>
+  <ul class="steps">
+    <li>Revisa el inventario del Dealer.</li>
+    <li>Aprovecha las tiradas de Zioles.</li>
+    <li>Explora las islas mientras realizas misiones.</li>
+    <li>Aprende a almacenar frutas.</li>
+    <li>Comprueba los cambios de cada actualización.</li>
+  </ul>
+</section>
+
+<section>
+  <h2>📖 Fuentes</h2>
+  <ul>
+    <li><a href="https://www.roblox.com/games/2753915549/Blox-Fruits"
+      target="_blank" rel="noopener">Blox Fruits en Roblox</a></li>
+    <li><a href="https://blox-fruits.fandom.com/wiki/Blox_Fruit_Gacha"
+      target="_blank" rel="noopener">Wiki del Gacha</a></li>
+    <li><a href="https://bloxfruitswiki.org/"
+      target="_blank" rel="noopener">Blox Fruits Wiki</a></li>
+  </ul>
+  <p>La información puede cambiar con futuras actualizaciones.</p>
+</section>
+
+</main>
+
+<footer>
+  <p>ROBLOX HUB © 2026</p>
+  <p>Sitio independiente. No afiliado a Roblox Corporation.</p>
+</footer>
+
+<script>
+const frutas = [
+  ["Rocket","comun","Permite impulsarse y desplazarse rápidamente."],
+  ["Spin","comun","Controla pequeños tornados."],
+  ["Blade","comun","Utiliza ataques con hojas afiladas."],
+  ["Spring","comun","Permite saltar y moverse con elasticidad."],
+  ["Bomb","comun","Crea explosiones y ataques de área."],
+  ["Smoke","comun","Controla el humo."],
+  ["Spike","comun","Crea púas para atacar."],
+
+  ["Flame","poco","Controla el fuego y lanza llamas."],
+  ["Ice","poco","Utiliza hielo para congelar enemigos."],
+  ["Sand","poco","Controla la arena."],
+  ["Dark","poco","Manipula la oscuridad."],
+  ["Eagle","poco","Otorga habilidades de ave."],
+  ["Diamond","poco","Endurece el cuerpo para defenderse."],
+
+  ["Light","rara","Controla la luz y permite desplazarse rápidamente."],
+  ["Rubber","rara","Utiliza ataques elásticos."],
+  ["Ghost","rara","Otorga poderes fantasmales."],
+  ["Magma","rara","Controla lava y ataques de gran daño."],
+
+  ["Quake","legendaria","Produce ondas sísmicas."],
+  ["Buddha","legendaria","Permite transformarse en una figura gigante."],
+  ["Love","legendaria","Utiliza habilidades relacionadas con el amor."],
+  ["Creation","legendaria","Crea estructuras y ataques especiales."],
+  ["Spider","legendaria","Controla telarañas."],
+  ["Sound","legendaria","Utiliza ondas sonoras."],
+  ["Phoenix","legendaria","Ofrece transformación y curación."],
+  ["Portal","legendaria","Permite abrir portales."],
+  ["Lightning","legendaria","Controla electricidad."],
+  ["Pain","legendaria","Utiliza ondas de impacto."],
+  ["Blizzard","legendaria","Controla tormentas de nieve."],
+
+  ["Gravity","mitica","Manipula la gravedad."],
+  ["Mammoth","mitica","Permite transformarse en mamut."],
+  ["T-Rex","mitica","Otorga poderes de dinosaurio."],
+  ["Dough","mitica","Controla una masa elástica."],
+  ["Shadow","mitica","Utiliza poderes de oscuridad."],
+  ["Venom","mitica","Controla veneno."],
+  ["Gas","mitica","Manipula gases y permite transformarse."],
+  ["Spirit","mitica","Utiliza poderes espirituales."],
+  ["Tiger","mitica","Permite transformarse en tigre."],
+  ["Yeti","mitica","Otorga poderes de criatura de hielo."],
+  ["Magnet","mitica","Manipula fuerzas magnéticas."],
+  ["Kitsune","mitica","Otorga poderes de zorro y fuego azul."],
+  ["Control","mitica","Permite controlar un espacio."],
+  ["Dragon","mitica","Otorga poderes y transformaciones de dragón."]
+];
+
+const metodos =
+  "Dealer (cuando está disponible), Gacha, aparición natural e intercambios.";
+
+const especiales = {
+  "Kitsune":
+    "También puede salir del Kitsune Shrine en Kitsune Island al ofrecer Azure Embers. La recompensa física tiene una posibilidad muy baja.",
+  "Dragon":
+    "También existe una posibilidad especial al recoger Dragon Eggs durante el Volcano Event de Prehistoric Island. No está garantizado."
+};
+
+const catalogo = document.getElementById("catalogoFrutas");
+const buscador = document.getElementById("buscarFruta");
+const botones = document.querySelectorAll(".filters button");
+const sinResultados = document.getElementById("sinResultados");
+
+let rarezaSeleccionada = "todos";
+
+function mostrarFrutas() {
+  const texto = buscador.value.toLowerCase();
+
+  const filtradas = frutas.filter(fruta => {
+    const coincideNombre = fruta[0].toLowerCase().includes(texto);
+    const coincideRareza =
+      rarezaSeleccionada === "todos" ||
+      fruta[1] === rarezaSeleccionada;
+
+    return coincideNombre && coincideRareza;
+  });
+
+  catalogo.innerHTML = filtradas.map(fruta => {
+    const [nombre, rareza, descripcion] = fruta;
+    // Los archivos usan el formato Nombre_Fruit.webp.
+    // Rocket es la excepción: rocket.webp.
+    const archivo = nombre === "Rocket"
+      ? "rocket.webp"
+      : `${nombre}_Fruit.webp`;
+    const metodo = especiales[nombre] || metodos;
+
+    return `
+      <article class="fruta-card">
+        <img
+          src="../imagenes/frutas/${archivo}"
+          alt="Fruta ${nombre}"
+          loading="lazy"
+        >
+
+        <div class="fruta-info">
+          <h3>${nombre}</h3>
+
+          <span class="rareza ${rareza}">
+            ${rareza.toUpperCase()}
+          </span>
+
+          <p>${descripcion}</p>
+
+          <p class="metodo">
+            <strong>Cómo conseguirla:</strong><br>
+            ${metodo}
+          </p>
+        </div>
+      </article>
+    `;
+  }).join("");
+
+  sinResultados.style.display =
+    filtradas.length ? "none" : "block";
+}
+
+buscador.addEventListener("input", mostrarFrutas);
+
+botones.forEach(boton => {
+  boton.addEventListener("click", () => {
+    botones.forEach(b => b.classList.remove("active"));
+    boton.classList.add("active");
+    rarezaSeleccionada = boton.dataset.filter;
+    mostrarFrutas();
+  });
+});
+
+mostrarFrutas();
+</script>
+
+</body>
+</html>
